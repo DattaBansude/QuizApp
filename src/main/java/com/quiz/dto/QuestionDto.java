@@ -12,6 +12,7 @@ public class QuestionDto {
     private String option4;
 
 
+    public QuestionDto() {}
     public int getId() {
         return id;
     }
